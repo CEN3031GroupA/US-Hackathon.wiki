@@ -1,7 +1,7 @@
 Link to images for Hackathon application:  
 [Sign-in](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Sign-In-Image)  
 [Home](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Home-Screen)  
-Menu  
+[Menu](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Menu)  
 Projects  
 Ideas  
 Schedule  
