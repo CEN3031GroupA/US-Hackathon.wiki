@@ -6,5 +6,5 @@ Link to images for Hackathon application:
 [Ideas](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Ideas)  
 Schedule  
 Admin Home  
-FAQs  
+[FAQs](https://github.com/CEN3031GroupA/US-Hackathon/wiki/FAQs)
 Articles  
