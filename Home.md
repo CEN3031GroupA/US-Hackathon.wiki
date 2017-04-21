@@ -3,7 +3,7 @@ Link to images for Hackathon application:
 [Home](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Home-Screen)  
 [Menu](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Menu)  
 [Projects](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Projects)  
-Ideas  
+[Ideas](https://github.com/CEN3031GroupA/US-Hackathon/wiki/Ideas)  
 Schedule  
 Admin Home  
 FAQs  
